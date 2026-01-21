@@ -1,0 +1,21 @@
+WorldGen: {
+	ExampleOrePassMessage: Mods.CustomOreMod.WorldGen.ExampleOrePassMessage
+	BlessedWithExampleOreMessage: Mods.CustomOreMod.WorldGen.BlessedWithExampleOreMessage
+}
+
+Tiles: {
+	ForestOre.MapEntry: Soul Ore
+	SoulOre.MapEntry: Soul Ore
+}
+
+Items: {
+	SoulOreItem: {
+		DisplayName: Soul Ore
+		Tooltip: ""
+	}
+
+	SoulBarItem: {
+		DisplayName: Soul Bar
+		Tooltip: ""
+	}
+}
